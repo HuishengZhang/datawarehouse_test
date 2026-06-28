@@ -1,0 +1,26 @@
+# 生成输出文件（体积大，不纳入版本控制）
+outputs/
+
+# 参考配置表（含元数据xlsx，体积大且可能含敏感信息）
+参考配置表/
+
+# SQL脚本源文件目录
+dml_fdw/
+dml_hdw/
+dml_rdh/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+_tmp_*
+*.tmp
+
+# WPS/Office锁定文件
+~$*
+
+# IDE配置
+.vscode/
+.idea/
